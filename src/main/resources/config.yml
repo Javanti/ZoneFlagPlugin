@@ -1,0 +1,5 @@
+damage-amount: 0.1
+
+# интевал получения эффекта и урона
+# каждые <task-interval> секунд игрок получает <damage-amount> дамага
+task-interval: 1
